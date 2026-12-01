@@ -8,20 +8,28 @@ Soft Balance는 모바일 앱, 웹, 센서와 임베디드 기술을 연결해 �
 
 | Project | Period | Description | Link |
 | --- | --- | --- | --- |
-| **BarSense** 🏆 | 2026 | 바벨의 기울기와 반복 횟수를 확인하고 세트·휴식·운동 기록을 관리하는 센서와 모바일 앱 | [Project Details](https://github.com/Soft-Balance/.github/blob/main/barsense/detail-barsense.md) |
+| **BarSense** 🏆 | 2026 | 바벨의 기울기와 반복 횟수를 확인하고 세트·휴식·운동 기록을 관리하는 센서와 모바일 앱 · 2026 SMIRP 학술대회 포스터 발표 | [Project Details](https://github.com/Soft-Balance/.github/blob/main/barsense/detail-barsense.md) |
 | **K-Fitness** | 2023 | 교내 헬스장과 운동 정보를 제공하기 위해 제작한 웹 프로그래밍 프로젝트 | [Repository](https://github.com/Soft-Balance/K-Fitness) |
 
 ### BarSense
 
-`MPU-6050 센서` → `Arduino Uno` → `HC-06` → `Android 앱`
+**1차 시제품** `MPU-6050` → `Arduino Uno` → `HC-06` → `Android 앱`  
+**2차 시제품 (A-M7S)** `BMI270` → `ESP32-C3` → `BLE` → `iOS·Android 앱`
 
 - Android에서 Y/Z축 기울기와 누적 반복 횟수 수신
 - 운동 선택, 수동 세트 종료, 휴식과 기록 관리 흐름 구현
 - SwiftUI 기반 iOS 화면과 기록 흐름 구현
-- 소형화 제품의 기구·PCB 배치 방향 설계
+- ESP32-C3·BMI270 기반 PCB와 3D 프린팅 케이스로 2차 시제품 제작
+- 2차 시제품과 iPhone 앱을 BLE로 연결해 벤치프레스 좌우 기울기 예비 측정(2명 · 12세트)
 - **2026학년도 상명대학교 창업경진대회 우수상**
+- **2026 SMIRP 학술대회 포스터 전시(11/26) · 발표 영상 제출(11/29)** · [포스터 PDF](https://github.com/Soft-Balance/.github/blob/main/barsense/smirp-2026/BarSense_SMIRP_2026_poster.pdf)
 
-현재 실제 기능 검증 목업은 Arduino Uno, MPU-6050, HC-06과 Android 앱을 사용합니다. BLE 기반 iOS 센서 연결, 배터리, 자동 세트 종료와 소형 PCB는 후속 개발·검증 범위입니다. 개발 저장소는 내부 자료를 포함해 비공개로 운영하고 있습니다.
+<p align="left">
+  <img src="https://raw.githubusercontent.com/Soft-Balance/.github/main/barsense/smirp-2026/prototypes.jpg" width="40%" alt="1차 시제품, 2차 시제품, PCB 기판과 앱 화면">
+  <img src="https://raw.githubusercontent.com/Soft-Balance/.github/main/barsense/smirp-2026/team-booth.jpg" width="40%" alt="학술대회 BarSense 부스">
+</p>
+
+예비 측정에서는 그립에 따른 기울기 차이를 구분하지 못했고, 대신 장착 보정·기울기 계산·자동 세트 중단 기준이라는 센서 오차 원인 3가지를 찾아 개선하고 있습니다. 배터리·충전, Android와 2차 시제품의 실기기 연결, 바벨 장착 상태의 BLE 안정성은 후속 검증 범위입니다. 개발 저장소는 내부 자료를 포함해 비공개로 운영하고 있습니다.
 
 ### K-Fitness
 
@@ -46,7 +54,7 @@ Soft Balance는 모바일 앱, 웹, 센서와 임베디드 기술을 연결해 �
 `Kotlin` `Jetpack Compose` `Swift` `SwiftUI`
 
 **Embedded & Hardware**  
-`Arduino` `MPU-6050` `HC-06` `Bluetooth` `KiCad`
+`Arduino` `MPU-6050` `HC-06` `Bluetooth` `ESP32-C3` `BMI270` `BLE` `PlatformIO` `KiCad`
 
 **Web & Server**  
 `JavaScript` `Node.js` `Express` `Python` `Flask` `MySQL` `SQLite`
