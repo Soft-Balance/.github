@@ -73,7 +73,7 @@
 <p align="left">
   <a href="./competition-2026/BarSense_창업경진대회_발표자료.pdf"><img src="./competition-2026/deck-cover.jpg" width="60%" alt="창업경진대회 발표자료 표지"></a>
   <br>
-  <sub>📄 <a href="./competition-2026/BarSense_창업경진대회_발표자료.pdf">발표자료 PDF</a> (12장) · 이미지를 눌러도 열립니다</sub>
+  <sub>📄 <a href="./competition-2026/BarSense_창업경진대회_발표자료.pdf">발표자료 PDF</a> (본편 27장, 15분 영상 발표에 쓴 최종본) · 이미지를 눌러도 열립니다</sub>
 </p>
 
 <p align="left">
