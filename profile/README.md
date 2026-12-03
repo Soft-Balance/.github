@@ -1,6 +1,10 @@
-# Soft Balance
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Soft-Balance/.github/main/profile/logo.png" width="140" alt="Soft Balance 로고">
+</p>
 
-> **기술의 가능성과 실제 사용 경험 사이의 균형을 만드는 팀**
+<h1 align="center">Soft Balance</h1>
+
+<p align="center"><b>기술의 가능성과 실제 사용 경험 사이의 균형을 만드는 팀</b></p>
 
 모바일 앱, 센서와 임베디드 기술을 연결해 일상에서 직접 쓸 수 있는 제품을 만듭니다. 프로토타입을 실제로 만들어 보고, 동작을 확인한 부분과 아직 검증할 부분을 나눠 기록합니다.
 
