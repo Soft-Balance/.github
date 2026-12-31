@@ -23,7 +23,7 @@
 </p>
 
 - 🏆 **2026학년도 상명대학교 창업경진대회 우수상** · [발표자료](https://github.com/Soft-Balance/.github/blob/main/barsense/competition-2026/BarSense_창업경진대회_발표자료.pdf)
-- 🎓 **2026 SMIRP 학술대회 포스터 전시·발표** · [포스터](https://github.com/Soft-Balance/.github/blob/main/barsense/smirp-2026/BarSense_SMIRP_2026_poster.pdf) · [발표자료](https://github.com/Soft-Balance/.github/blob/main/barsense/smirp-2026/BarSense_SMIRP_2026_발표자료.pdf)
+- 🎓 **2026 SMIRP 학술대회 입선** · [포스터](https://github.com/Soft-Balance/.github/blob/main/barsense/smirp-2026/BarSense_SMIRP_2026_poster.pdf) · [발표자료](https://github.com/Soft-Balance/.github/blob/main/barsense/smirp-2026/BarSense_SMIRP_2026_발표자료.pdf)
 - 1차 시제품 `Arduino Uno` `MPU-6050` `HC-06` → 2차 시제품(A-M7S) `ESP32-C3` `BMI270` `BLE`, 직접 설계한 PCB와 3D 프린팅 케이스
 - Android(Kotlin·Compose)·iOS(SwiftUI) 앱에서 운동 선택·세트 종료·휴식·기록 관리
 
